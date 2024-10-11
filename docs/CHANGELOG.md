@@ -1,15 +1,1 @@
-- [2025-05-18T13:07:46] fix: resolve minor edge cases in configuration parsing
-- [2025-07-02T16:48:35] fix: resolve minor edge cases in configuration parsing
-- [2025-07-04T09:10:14] fix: resolve minor edge cases in configuration parsing
-- [2025-08-15T11:57:14] docs(changelog): update release notes and revision log
-- [2025-08-31T18:08:08] docs(changelog): update release notes and revision log
-- [2025-09-23T20:51:55] docs(changelog): update release notes and revision log
-- [2025-10-17T22:17:37] fix: resolve minor edge cases in configuration parsing
-- [2025-11-01T15:21:59] docs(changelog): update release notes and revision log
-- [2026-01-09T12:51:10] fix: resolve minor edge cases in configuration parsing
-- [2026-03-26T14:05:23] docs(changelog): update release notes and revision log
-- [2026-04-07T15:51:01] docs(changelog): update release notes and revision log
-- [2026-05-08T21:08:44] docs(changelog): update release notes and revision log
-- [2026-05-11T22:14:27] fix: resolve minor edge cases in configuration parsing
-- [2026-05-27T13:17:24] fix: resolve minor edge cases in configuration parsing
-- [2026-07-30T20:04:27] fix: resolve minor edge cases in configuration parsing
+<!-- [2024-10-11T15:06:26] docs(changelog): update version release notes -->
