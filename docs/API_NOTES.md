@@ -8,3 +8,4 @@
 - [2025-08-27T11:00:00] docs: update API references and integration details
 - [2025-11-06T10:54:48] docs: update API references and integration details
 - [2026-06-25T15:48:10] docs: update API references and integration details
+<!-- [2025-01-07T09:30:08] docs: update API integration guidelines -->
