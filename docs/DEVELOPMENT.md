@@ -1,0 +1,1 @@
+- [2025-01-16T19:10:00] docs: update local setup and development workflow steps
