@@ -1,1 +1,2 @@
 <!-- [2024-09-24T11:36:46] style: improve formatting and badge alignment -->
+<!-- [2025-01-23T22:35:43] docs(readme): update project documentation and overview -->
