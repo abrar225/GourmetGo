@@ -123,3 +123,4 @@
 - [2025-04-24T22:33:34] perf: improve execution speed in hot paths
 - [2025-04-26T10:46:12] chore: update dependencies and environment config
 - [2025-04-29T18:23:09] docs: update activity log and documentation
+- [2025-04-30T09:16:03] docs: clarify API usage examples in documentation
