@@ -1,0 +1,1 @@
+- [2025-05-02T21:14:42] style: enhance README formatting and badge definitions
