@@ -131,3 +131,4 @@
 - [2025-05-25T13:06:21] docs: update activity log and documentation
 - [2025-05-25T13:39:11] refactor: optimize internal helper functions
 - [2025-05-29T20:11:32] feat: add utility methods for state management
+- [2025-06-04T16:40:59] chore: update configuration and build scripts
