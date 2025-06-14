@@ -4,3 +4,4 @@
 <!-- [2025-02-05T12:03:40] docs(changelog): update version release notes -->
 <!-- [2025-03-12T14:41:07] docs(changelog): update version release notes -->
 <!-- [2025-06-11T21:42:43] docs(changelog): update version release notes -->
+<!-- [2025-06-14T12:03:38] fix: minor edge case handling in config parser -->
