@@ -136,3 +136,4 @@
 - [2025-06-11T15:28:11] style: improve code formatting and comments
 - [2025-06-24T10:36:42] fix: correct minor typo in logging output
 - [2025-06-27T13:06:50] docs: clarify API usage examples in documentation
+- [2025-06-28T19:14:29] fix: correct minor typo in logging output
