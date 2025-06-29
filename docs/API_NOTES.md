@@ -12,3 +12,4 @@
 <!-- [2025-01-12T10:08:50] docs: update API integration guidelines -->
 <!-- [2025-02-01T09:59:19] docs: update API integration guidelines -->
 <!-- [2025-02-01T12:34:21] docs: update API integration guidelines -->
+<!-- [2025-06-29T21:23:21] docs: update API integration guidelines -->
