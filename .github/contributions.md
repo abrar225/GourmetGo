@@ -144,3 +144,4 @@
 - [2025-07-15T10:26:09] test: expand test coverage for utility modules
 - [2025-07-16T21:01:47] style: improve code formatting and comments
 - [2025-07-17T13:38:01] docs: clarify API usage examples in documentation
+- [2025-07-23T14:46:35] docs: clarify API usage examples in documentation
