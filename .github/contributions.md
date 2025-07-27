@@ -145,3 +145,4 @@
 - [2025-07-16T21:01:47] style: improve code formatting and comments
 - [2025-07-17T13:38:01] docs: clarify API usage examples in documentation
 - [2025-07-23T14:46:35] docs: clarify API usage examples in documentation
+- [2025-07-27T22:28:16] fix: correct minor typo in logging output
