@@ -1,3 +1,4 @@
 - [2025-08-08T10:24:38] refactor: clean up unused variables and imports
 - [2025-08-13T15:09:59] chore: update configuration and build scripts
 - [2025-08-20T21:12:43] fix: resolve edge cases in parameter validation
+- [2025-09-04T21:33:22] fix: correct minor typo in logging output
