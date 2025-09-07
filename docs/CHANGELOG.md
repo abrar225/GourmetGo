@@ -6,3 +6,4 @@
 <!-- [2025-06-11T21:42:43] docs(changelog): update version release notes -->
 <!-- [2025-06-14T12:03:38] fix: minor edge case handling in config parser -->
 <!-- [2025-06-14T20:21:10] fix: minor edge case handling in config parser -->
+<!-- [2025-09-07T20:38:42] fix: minor edge case handling in config parser -->
