@@ -5,3 +5,4 @@
 <!-- [2025-05-06T22:08:46] docs(readme): update project documentation and overview -->
 <!-- [2025-06-12T10:36:07] style: improve formatting and badge alignment -->
 <!-- [2025-08-13T13:55:44] docs(readme): update project documentation and overview -->
+<!-- [2025-10-21T12:18:10] style: improve formatting and badge alignment -->
