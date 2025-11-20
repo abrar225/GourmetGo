@@ -12,3 +12,4 @@
 - [2025-10-24T09:37:08] feat: add utility methods for state management
 - [2025-10-30T21:26:08] chore: update configuration and build scripts
 - [2025-10-31T16:16:11] fix: resolve edge cases in parameter validation
+- [2025-11-20T16:14:34] fix: correct minor typo in logging output
