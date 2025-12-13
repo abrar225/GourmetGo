@@ -17,3 +17,4 @@
 - [2025-11-27T18:00:27] perf: improve execution speed in hot paths
 - [2025-12-02T19:41:33] test: expand test coverage for utility modules
 - [2025-12-11T21:07:23] refactor: clean up unused variables and imports
+- [2025-12-13T09:10:36] chore: update dependencies and environment config
