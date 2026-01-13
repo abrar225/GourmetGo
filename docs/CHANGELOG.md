@@ -12,3 +12,4 @@
 <!-- [2025-12-23T16:11:04] fix: minor edge case handling in config parser -->
 <!-- [2026-01-05T18:20:03] fix: minor edge case handling in config parser -->
 <!-- [2026-01-06T18:13:28] docs(changelog): update version release notes -->
+<!-- [2026-01-13T12:40:44] docs(changelog): update version release notes -->
