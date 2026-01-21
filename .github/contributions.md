@@ -30,3 +30,4 @@
 - [2026-01-14T11:04:27] perf: improve execution speed in hot paths
 - [2026-01-16T16:55:03] test: expand test coverage for utility modules
 - [2026-01-16T20:09:34] docs: clarify API usage examples in documentation
+- [2026-01-21T21:22:43] refactor: clean up unused variables and imports
