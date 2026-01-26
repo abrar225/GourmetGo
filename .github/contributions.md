@@ -31,3 +31,4 @@
 - [2026-01-16T16:55:03] test: expand test coverage for utility modules
 - [2026-01-16T20:09:34] docs: clarify API usage examples in documentation
 - [2026-01-21T21:22:43] refactor: clean up unused variables and imports
+- [2026-01-26T21:50:35] docs: clarify API usage examples in documentation
