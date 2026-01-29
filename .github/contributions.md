@@ -32,3 +32,4 @@
 - [2026-01-16T20:09:34] docs: clarify API usage examples in documentation
 - [2026-01-21T21:22:43] refactor: clean up unused variables and imports
 - [2026-01-26T21:50:35] docs: clarify API usage examples in documentation
+- [2026-01-29T18:32:38] chore: update configuration and build scripts
