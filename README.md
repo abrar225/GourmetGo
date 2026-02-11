@@ -6,3 +6,4 @@
 - [2025-09-24T09:33:26] docs(readme): improve documentation notes and usage guidelines
 - [2026-01-02T13:08:12] style: enhance README formatting and badge definitions
 - [2026-01-09T15:46:04] style: enhance README formatting and badge definitions
+- [2026-02-11T10:42:47] style: enhance README formatting and badge definitions
