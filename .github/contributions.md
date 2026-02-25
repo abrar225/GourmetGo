@@ -38,3 +38,4 @@
 - [2026-02-13T12:38:34] docs: update activity log and documentation
 - [2026-02-18T10:24:43] refactor: optimize internal helper functions
 - [2026-02-19T14:34:51] chore: update configuration and build scripts
+- [2026-02-25T10:21:06] fix: resolve edge cases in parameter validation
