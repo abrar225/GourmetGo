@@ -8,3 +8,4 @@
 <!-- [2025-06-12T16:31:14] docs: update system architecture details -->
 <!-- [2026-01-09T20:18:30] docs: update system architecture details -->
 <!-- [2026-01-31T15:15:06] docs: update system architecture details -->
+<!-- [2026-03-23T14:45:49] docs: update system architecture details -->
