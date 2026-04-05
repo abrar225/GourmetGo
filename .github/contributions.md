@@ -48,3 +48,4 @@
 - [2026-04-02T19:52:02] refactor: optimize internal helper functions
 - [2026-04-03T16:46:43] docs: clarify API usage examples in documentation
 - [2026-04-03T20:23:41] style: improve code formatting and comments
+- [2026-04-05T21:55:47] chore: update configuration and build scripts
