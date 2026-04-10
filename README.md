@@ -9,3 +9,4 @@
 <!-- [2025-10-23T12:20:53] style: improve formatting and badge alignment -->
 <!-- [2026-03-01T17:49:55] docs(readme): update project documentation and overview -->
 <!-- [2026-03-27T14:37:32] docs(readme): update project documentation and overview -->
+<!-- [2026-04-10T20:28:38] style: improve formatting and badge alignment -->
