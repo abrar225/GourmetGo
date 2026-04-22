@@ -56,3 +56,4 @@
 - [2026-04-16T16:50:34] style: improve code formatting and comments
 - [2026-04-20T22:39:08] chore: update configuration and build scripts
 - [2026-04-22T11:15:50] style: improve code formatting and comments
+- [2026-04-22T11:55:30] docs: clarify API usage examples in documentation
