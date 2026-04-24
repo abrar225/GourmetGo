@@ -6,3 +6,4 @@
 - [2025-12-22T21:49:44] docs: update local setup and development workflow steps
 - [2026-03-03T14:14:51] docs: update local setup and development workflow steps
 - [2026-03-10T21:46:59] docs: update local setup and development workflow steps
+- [2026-04-24T15:36:12] docs: update local setup and development workflow steps
