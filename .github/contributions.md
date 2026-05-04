@@ -58,3 +58,4 @@
 - [2026-04-22T11:15:50] style: improve code formatting and comments
 - [2026-04-22T11:55:30] docs: clarify API usage examples in documentation
 - [2026-04-23T20:28:39] refactor: optimize internal helper functions
+- [2026-05-04T13:44:22] docs: update activity log and documentation
