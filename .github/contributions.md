@@ -60,3 +60,4 @@
 - [2026-04-23T20:28:39] refactor: optimize internal helper functions
 - [2026-05-04T13:44:22] docs: update activity log and documentation
 - [2026-05-06T11:49:39] docs: clarify API usage examples in documentation
+- [2026-05-06T18:29:32] docs: clarify API usage examples in documentation
