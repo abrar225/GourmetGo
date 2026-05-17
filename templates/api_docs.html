@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GourmeGo API Docs</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f5efe4;
+            --panel: #fffaf2;
+            --text: #241b12;
+            --muted: #66584a;
+            --accent: #cb4b16;
+            --border: #e5d3bd;
+        }
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background: linear-gradient(180deg, #f3eadc 0%, var(--bg) 100%);
+            color: var(--text);
+        }
+        main {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 48px 20px 72px;
+        }
+        h1, h2 {
+            margin: 0 0 12px;
+        }
+        p, li {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+        .hero, .panel {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 14px 28px rgba(36, 27, 18, 0.06);
+        }
+        .hero {
+            margin-bottom: 24px;
+        }
+        .grid {
+            display: grid;
+            gap: 18px;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+        a {
+            color: var(--accent);
+        }
+        code {
+            background: #f4e6d4;
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <section class="hero">
+        <h1>GourmeGo API</h1>
+        <p>Phase 2 docs endpoint for customer, restaurant, delivery, notification, and payment operations.</p>
+        <p>Machine-readable schema: <a href="/api/schema/">/api/schema/</a></p>
+        <p>Authentication: JWT Bearer token on protected endpoints.</p>
+    </section>
+
+    <section class="grid">
+        <article class="panel">
+            <h2>Core Flows</h2>
+            <p><code>/api/auth/</code>, <code>/api/restaurants/</code>, <code>/api/cart/</code>, <code>/api/orders/</code></p>
+        </article>
+        <article class="panel">
+            <h2>Payments</h2>
+            <p><code>/api/payments/</code> includes Razorpay create, verify, refunds, webhook events, and settlements.</p>
+        </article>
+        <article class="panel">
+            <h2>Operations</h2>
+            <p>Admin-only endpoints expose webhook event history and settlement reconciliation for operator workflows.</p>
+        </article>
+        <article class="panel">
+            <h2>Reliability</h2>
+            <p>Scoped throttling is active for auth, payment, refund, webhook, and ops endpoints.</p>
+        </article>
+    </section>
+</main>
+</body>
+</html>

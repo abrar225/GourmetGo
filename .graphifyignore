@@ -1,0 +1,57 @@
+# Graphify ignore file for GourmeGo project
+# Same syntax as .gitignore
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Django collected static & media uploads
+staticfiles/
+media/
+
+# Database files
+*.sqlite3
+db.sqlite3
+
+# Node modules (if any frontend)
+node_modules/
+
+# Build / dist outputs
+dist/
+build/
+.next/
+
+# Next.js generated files
+next-env.d.ts
+*.lock
+package-lock.json
+
+# Auto-generated files
+*.generated.py
+migrations/
+
+# Docker & CI artifacts
+.github/
+docker/
+.dockerignore
+dump.rdb
+
+# Cache and coverage
+.cache/
+.coverage
+htmlcov/
+graphify-out/cache/
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/

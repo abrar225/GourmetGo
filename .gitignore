@@ -1,0 +1,97 @@
+# ─────────────────────────────────────────────
+# Deployment env files (contain real secrets — NEVER commit)
+# ─────────────────────────────────────────────
+deploy/
+
+# ─────────────────────────────────────────────
+# AI / Agent tool directories (local only)
+# ─────────────────────────────────────────────
+.agent/
+.agents/
+
+# ─────────────────────────────────────────────
+# pnpm store (package cache — do not commit)
+# ─────────────────────────────────────────────
+.pnpm-store/
+
+# ─────────────────────────────────────────────
+# Python / Django
+# ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.production
+.env.staging
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+*.log
+
+# ─────────────────────────────────────────────
+# Node / Frontend
+# ─────────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.production.local
+frontend/.env.development.local
+
+# ─────────────────────────────────────────────
+# IDE / OS
+# ─────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────────────────────
+# Testing / Coverage
+# ─────────────────────────────────────────────
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+frontend/test-results/
+frontend/playwright-report/
+
+# ─────────────────────────────────────────────
+# Graphify (local code graph)
+# ─────────────────────────────────────────────
+graphify-out/
+apps/graphify-out/
+
+# ─────────────────────────────────────────────
+# Keep example files
+# ─────────────────────────────────────────────
+!.env.example
+!.env.production.example
+!frontend/.env.example
+
+# ─────────────────────────────────────────────
+# Redis persistence & runtime artifacts
+# ─────────────────────────────────────────────
+dump.rdb
+*.rdb
+
+# ─────────────────────────────────────────────
+# Design assets & prototype scratch files
+# (not source code — should never be committed)
+# ─────────────────────────────────────────────
+Stitch-Grmetgo-UI design/
+scratch/*.html
+scratch/*.htm
