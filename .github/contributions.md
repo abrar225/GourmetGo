@@ -62,3 +62,4 @@
 - [2026-05-06T11:49:39] docs: clarify API usage examples in documentation
 - [2026-05-06T18:29:32] docs: clarify API usage examples in documentation
 - [2026-05-09T09:52:06] test: expand test coverage for utility modules
+- [2026-05-17T13:22:39] feat: add utility methods for state management
