@@ -67,3 +67,4 @@
 - [2026-05-22T17:35:20] chore: update dependencies and environment config
 - [2026-05-24T13:10:17] feat: add utility methods for state management
 - [2026-05-31T17:44:54] docs: clarify API usage examples in documentation
+- [2026-06-04T13:32:58] fix: resolve edge cases in parameter validation
