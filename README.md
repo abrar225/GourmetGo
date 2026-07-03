@@ -15,3 +15,4 @@
 <!-- [2026-05-19T14:21:20] docs(readme): update project documentation and overview -->
 <!-- [2026-05-22T19:08:15] style: improve formatting and badge alignment -->
 <!-- [2026-06-21T18:50:14] style: improve formatting and badge alignment -->
+<!-- [2026-07-03T14:39:21] docs(readme): update project documentation and overview -->
