@@ -77,3 +77,4 @@
 - [2026-07-03T15:21:45] fix: resolve edge cases in parameter validation
 - [2026-07-05T19:02:50] docs: clarify API usage examples in documentation
 - [2026-07-14T09:28:00] fix: resolve edge cases in parameter validation
+- [2026-07-17T14:00:00] refactor: clean up unused variables and imports
