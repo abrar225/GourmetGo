@@ -17,3 +17,4 @@
 <!-- [2026-06-21T18:50:14] style: improve formatting and badge alignment -->
 <!-- [2026-07-03T14:39:21] docs(readme): update project documentation and overview -->
 <!-- [2026-07-12T16:39:54] docs(readme): update project documentation and overview -->
+<!-- [2026-07-27T11:26:01] docs(readme): update project documentation and overview -->
