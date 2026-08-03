@@ -90,3 +90,4 @@
 - [2026-07-31T12:04:52] style: improve code formatting and comments
 - [2026-07-31T14:34:23] chore: update dependencies and environment config
 - [2026-08-03T10:02:47] refactor: optimize internal helper functions
+- [2026-08-03T11:47:09] fix: resolve edge cases in parameter validation
