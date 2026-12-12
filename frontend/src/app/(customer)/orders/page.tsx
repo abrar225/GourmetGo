@@ -63,10 +63,10 @@ export default function CustomerOrdersPage() {
   // ✅ Granular shallow selector
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
   const [orders, setOrders] = useState<Order[]>([]);
-  const [tracking, setTracking] = useState<TrackingData | null>(null);
+  const [trackingRecord, setTracking] = useState<TrackingData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [riderCoords, setRiderCoords] = useState<{ latitude: number; longitude: number } | null>(null);
+  const [riderPosition, setRiderCoords] = useState<{ latitude: number; longitude: number } | null>(null);
   const trackingIntervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const loadOrders = useCallback(async (silent = false) => {
@@ -87,16 +87,17 @@ export default function CustomerOrdersPage() {
     [loadOrders],
   );
 
-  const loadTracking = useCallback(async (assignmentId: number) => {
+  const loadTracking = useCallback(async (assignmentId: number, signal: AbortSignal) => {
     try {
-      const response = await api.get(`/delivery/assignments/${assignmentId}/tracking/`);
+      const response = await api.get(`/delivery/assignments/${assignmentId}/tracking/`, { signal });
+      if (signal.aborted) return;
       const data = response.data as TrackingData;
       setTracking(data);
       if (data.rider_latitude != null && data.rider_longitude != null) {
         setRiderCoords({ latitude: data.rider_latitude, longitude: data.rider_longitude });
       }
     } catch {
-      setTracking(null);
+      if (!signal.aborted) setTracking(null);
     }
   }, []);
 
@@ -127,16 +128,23 @@ export default function CustomerOrdersPage() {
   );
 
   const assignmentId = activeOrder?.delivery_assignment_id;
+  const [trackedId, setTrackedId] = useState(assignmentId);
+  if (trackedId !== assignmentId) {
+    setTrackedId(assignmentId);
+    setTracking(null);
+    setRiderCoords(null);
+  }
+  const tracking = assignmentId ? trackingRecord : null;
+  const riderCoords = assignmentId ? riderPosition : null;
 
   useEffect(() => {
-    if (!assignmentId) {
-      setTracking(null);
-      setRiderCoords(null);
-      return;
-    }
-    void loadTracking(assignmentId);
-    trackingIntervalRef.current = setInterval(() => { void loadTracking(assignmentId); }, 10000);
+    if (!assignmentId) return;
+    const controller = new AbortController();
+    const firstPoll = setTimeout(() => { void loadTracking(assignmentId, controller.signal); }, 0);
+    trackingIntervalRef.current = setInterval(() => { void loadTracking(assignmentId, controller.signal); }, 10000);
     return () => {
+      clearTimeout(firstPoll);
+      controller.abort();
       if (trackingIntervalRef.current) {
         clearInterval(trackingIntervalRef.current);
         trackingIntervalRef.current = null;

@@ -27,8 +27,8 @@ DATABASES = {
 # ✅ PHASE 5 HARDENING: Persistent DB connections — reduces connection churn under load
 CONN_MAX_AGE = 60
 
-# Static files - use WhiteNoise
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+# Development serves source assets without a collectstatic manifest.
+STATICFILES_STORAGE = 'django.contrib.staticfiles.storage.StaticFilesStorage'
 
 # ────────────────────────────────────────────────────────────
 # ✅ PHASE 2: Django Debug Toolbar — hardened, memory-safe
