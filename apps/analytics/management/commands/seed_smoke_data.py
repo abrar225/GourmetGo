@@ -33,6 +33,19 @@ class Command(BaseCommand):
             vendor = self._user("vendor@gourmego.test", "Smoke", "Vendor", "restaurant_owner")
             rider = self._user("rider@gourmego.test", "Smoke", "Rider", "delivery_partner")
 
+            # The review screen only exposes approval actions for pending users.
+            pending = self._user("pending@gourmego.test", "Pending", "Owner", "restaurant_owner")
+            pending.set_unusable_password()
+            pending.save(update_fields=["password"])
+            RestaurantOwnerProfile.objects.update_or_create(
+                user=pending,
+                defaults={
+                    "business_name": "Pending Kitchen",
+                    "verification_status": RestaurantOwnerProfile.VerificationStatus.PENDING,
+                    "is_onboarding_complete": True,
+                },
+            )
+
             RestaurantOwnerProfile.objects.update_or_create(
                 user=vendor,
                 defaults={

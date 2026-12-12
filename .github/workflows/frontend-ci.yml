@@ -105,7 +105,8 @@ jobs:
 
       - name: Start backend
         run: |
-          python manage.py runserver 0.0.0.0:8000 &
+          python manage.py runserver 127.0.0.1:8000 --noreload &
+          echo "$!" > "$RUNNER_TEMP/smoke-server.pid"
           sleep 3
           curl --retry 5 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/healthz/
         working-directory: .
@@ -121,6 +122,16 @@ jobs:
         run: npx playwright test tests/e2e/role-smoke.spec.ts
         env:
           PLAYWRIGHT_BASE_URL: http://localhost:3000
+
+      # Give each suite an isolated process and in-memory cache.
+      - name: Start clean backend for visual tests
+        working-directory: .
+        run: |
+          kill "$(cat "$RUNNER_TEMP/smoke-server.pid")"
+          sleep 2
+          python manage.py runserver 127.0.0.1:8000 --noreload &
+          sleep 3
+          curl --fail --retry 5 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/healthz/
 
       - name: Run visual smoke tests
         run: npx playwright test tests/e2e/visual-smoke.spec.ts
