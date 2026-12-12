@@ -43,7 +43,7 @@ async function login(page: Page, path: string, email: string, landing: RegExp) {
   await expect(page).toHaveURL(url => !url.pathname.startsWith('/login') && landing.test(url.pathname));
   // Wait for hydration and the authenticated layout before another navigation.
   if (path === '/login') {
-    await expect(page.getByRole('button', { name: 'Open cart' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Open cart' }).filter({ visible: true }).first()).toBeVisible();
   } else {
     await expect(page.getByRole('button', { name: /sign out/i })).toBeVisible();
   }
