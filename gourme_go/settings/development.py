@@ -77,6 +77,7 @@ except ImportError:
 # Email backend - all real email is sent via Resend SDK directly.
 # Django's EMAIL_BACKEND is only used for admin error emails (mail_admins).
 if IS_RUNNING_TESTS:
+    CHANNEL_LAYERS = {"default": {"BACKEND": "channels.layers.InMemoryChannelLayer"}}
     EMAIL_BACKEND = 'django.core.mail.backends.locmem.EmailBackend'
 else:
     EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
