@@ -1,4 +1,6 @@
-# GourmetGo
+<img src=".github/project-cover.svg" width="100%" alt="GourmetGo · Track an order from restaurant menu to delivery.">
+
+[Django apps](apps/) · [Frontend](frontend/) · [Staging](STAGING_RUNBOOK.md)
 
 A food ordering application with a Django backend and a Next.js frontend. Follow an order through [restaurants](apps/restaurants/), [cart](apps/cart/), [orders](apps/orders/) and [delivery](apps/delivery/).
 
