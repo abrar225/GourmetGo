@@ -41,6 +41,12 @@ async function login(page: Page, path: string, email: string, landing: RegExp) {
   await page.getByRole('button', { name: /log in/i }).click();
   // A suffix match on /login/vendor or /login/admin races the login request.
   await expect(page).toHaveURL(url => !url.pathname.startsWith('/login') && landing.test(url.pathname));
+  // Wait for hydration and the authenticated layout before another navigation.
+  if (path === '/login') {
+    await expect(page.getByRole('button', { name: 'Open cart' })).toBeVisible();
+  } else {
+    await expect(page.getByRole('button', { name: /sign out/i })).toBeVisible();
+  }
 }
 
 test.describe('responsive visual smoke', () => {
@@ -56,7 +62,7 @@ test.describe('responsive visual smoke', () => {
       for (const viewport of viewports) {
         await page.setViewportSize(viewport);
         for (const route of suite.routes) {
-          await page.goto(route);
+          if (new URL(page.url()).pathname !== route) await page.goto(route);
           await expect(page.locator('body')).toBeVisible();
           await expect(page.locator('body')).not.toContainText(/Unhandled Runtime Error|Application error/i);
           await page.screenshot({
